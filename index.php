@@ -1,11 +1,11 @@
 <!doctype html>
 <html class="scroll-smooth" lang="en">
  <head> 
-  <script defer src="rw/elements/com.realmac.corepack/alpine-collapse.js?rwcache=817596930"></script> 
-  <script defer src="rw/elements/com.realmac.corepack/alpine-intersect.js?rwcache=817596930"></script> 
-  <script defer src="rw/elements/com.realmac.corepack/alpine-store-transitions.js?rwcache=817596930"></script> 
-  <script defer src="rw/elements/com.realmac.corepack/alpine-store-filters.js?rwcache=817596930"></script> 
-  <script defer src="rw/elements/com.realmac.corepack/alpine.js?rwcache=817596930"></script> 
+  <script defer src="rw/elements/com.realmac.corepack/alpine-collapse.js?rwcache=817597982"></script> 
+  <script defer src="rw/elements/com.realmac.corepack/alpine-intersect.js?rwcache=817597982"></script> 
+  <script defer src="rw/elements/com.realmac.corepack/alpine-store-transitions.js?rwcache=817597982"></script> 
+  <script defer src="rw/elements/com.realmac.corepack/alpine-store-filters.js?rwcache=817597982"></script> 
+  <script defer src="rw/elements/com.realmac.corepack/alpine.js?rwcache=817597982"></script> 
   <meta charset="utf-8" /> 
   <meta http-equiv="x-ua-compatible" content="ie=edge" /> 
   <meta name="viewport" content="width=device-width" /> 
@@ -19,7 +19,7 @@
   <meta property="og:title" content="Home" /> 
   <meta property="og:url" content="http://www.bnn-consulting.com/" /> 
   <title>Home</title> 
-  <link href="index.css?rwcache=817596930" media="all" rel="stylesheet" type="text/css" /> 
+  <link href="index.css?rwcache=817597982" media="all" rel="stylesheet" type="text/css" /> 
   <style lang="css">
     /* Required for alpine.js x-cloak directive to work */
     [x-cloak] {
@@ -45,7 +45,7 @@
         /* Firefox */
     }
 </style> 
-  <link rel="stylesheet" type="text/css" media="all" href="rw/styles/consolidated.css?rwcache=817596930" /> 
+  <link rel="stylesheet" type="text/css" media="all" href="rw/styles/consolidated.css?rwcache=817597982" /> 
  </head> 
  <body class="bg-surface-50 dark:bg-surface-950"> 
   <div x-data="navigationStandard('mobile-menu-rw69B0B54C_DF21_46DF_B9CA_6E81F5FE392B')" class="relative z-50"> 
