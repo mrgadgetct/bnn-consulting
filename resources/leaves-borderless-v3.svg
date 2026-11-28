@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 315" width="500" height="315" style="background: transparent;">
+  <defs>
+    <!-- Clip paths strictly matching the true leaf silhouettes -->
+    <clipPath id="clip-large-leaf">
+      <path d="M 488.76,11.95 C 488.76,11.95 479.40,8.51 468.54,7.60 C 457.68,6.70 440.07,5.43 423.60,6.52 C 407.12,7.60 386.33,9.96 369.66,14.12 C 353.00,18.28 336.70,25.16 323.60,31.50 C 310.49,37.84 291.01,52.14 291.01,52.14 C 291.01,52.14 289.89,48.88 289.89,48.88 C 289.89,48.88 295.32,47.61 288.76,53.22 C 282.21,58.84 262.55,70.24 250.56,82.55 C 238.58,94.86 224.91,115.32 216.85,127.09 C 208.80,138.85 206.74,143.20 202.25,153.16 C 197.75,163.11 193.45,173.25 189.89,186.83 C 186.33,200.41 181.84,216.52 180.90,234.62 C 179.96,252.72 184.27,295.45 184.27,295.45 C 184.27,295.45 208.05,301.42 224.72,301.97 C 241.39,302.51 268.35,301.06 284.27,298.71 C 300.19,296.35 308.05,292.37 320.22,287.84 C 332.40,283.32 345.51,277.53 357.30,271.55 C 369.10,265.58 378.28,261.96 391.01,252.00 C 403.75,242.04 422.47,224.12 433.71,211.81 C 444.94,199.50 451.87,188.46 458.43,178.14 C 464.98,167.82 468.35,161.66 473.03,149.90 C 477.72,138.13 483.33,120.93 486.52,107.53 C 489.70,94.14 491.76,85.45 492.13,69.52 C 492.51,53.59 488.76,11.95 488.76,11.95 Z"/>
+    </clipPath>
+    <clipPath id="clip-small-leaf">
+      <path d="M 15.73,140.12 C 15.73,140.12 12.73,145.91 12.36,154.24 C 11.99,162.57 12.36,180.67 13.48,190.09 C 14.61,199.50 14.79,201.31 19.10,210.72 C 23.41,220.14 32.40,237.34 39.33,246.57 C 46.25,255.80 52.43,260.15 60.67,266.12 C 68.91,272.09 83.52,278.97 88.76,282.41 C 94.01,285.85 92.13,286.76 92.13,286.76 C 92.13,286.76 93.63,285.13 95.51,285.67 C 97.38,286.22 96.82,288.21 103.37,290.02 C 109.93,291.83 123.03,295.63 134.83,296.53 C 146.63,297.44 174.16,295.45 174.16,295.45 C 174.16,295.45 177.53,287.48 177.53,278.07 C 177.53,268.66 176.03,249.47 174.16,238.97 C 172.28,228.47 170.97,224.12 166.29,215.07 C 161.61,206.02 152.43,192.44 146.07,184.66 C 139.70,176.87 136.89,174.34 128.09,168.36 C 119.29,162.39 105.81,153.70 93.26,148.81 C 80.71,143.92 65.73,140.48 52.81,139.03 C 39.89,137.59 15.73,140.12 15.73,140.12 Z"/>
+    </clipPath>
+
+    <!-- Soft vector blur for natural leaf shading transitions -->
+    <filter id="leaf-soften" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+    <filter id="leaf-soften-tight" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.8"/>
+    </filter>
+
+    <!-- Base bright sunlit banana-leaf gradient for large right leaf -->
+    <linearGradient id="grad-large-base" x1="15%" y1="90%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#6EB400"/>
+      <stop offset="40%" stop-color="#A6DF00"/>
+      <stop offset="72%" stop-color="#C8F41A"/>
+      <stop offset="100%" stop-color="#AEE306"/>
+    </linearGradient>
+
+    <!-- Sunlit highlight along the upper midrib ridge -->
+    <linearGradient id="grad-midrib-glow" x1="25%" y1="85%" x2="90%" y2="10%">
+      <stop offset="0%" stop-color="#9CD800" stop-opacity="0.2"/>
+      <stop offset="45%" stop-color="#EEFF66" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#DDFB38" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#B8EA0B" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Deep rolled inner leaf curl gradient -->
+    <radialGradient id="grad-inner-roll" cx="38%" cy="62%" r="65%">
+      <stop offset="0%" stop-color="#226800"/>
+      <stop offset="48%" stop-color="#489600"/>
+      <stop offset="82%" stop-color="#6CB500"/>
+      <stop offset="100%" stop-color="#87CA00"/>
+    </radialGradient>
+
+    <!-- Deepest shadow pocket inside the curled leaf base -->
+    <radialGradient id="grad-curl-pocket" cx="45%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#195500"/>
+      <stop offset="65%" stop-color="#2B7400"/>
+      <stop offset="100%" stop-color="#499800" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Left smaller leaf rich gradient -->
+    <linearGradient id="grad-small-leaf" x1="8%" y1="20%" x2="92%" y2="85%">
+      <stop offset="0%" stop-color="#6BB500"/>
+      <stop offset="50%" stop-color="#539D00"/>
+      <stop offset="100%" stop-color="#69B100"/>
+    </linearGradient>
+
+    <!-- Left leaf central fold shadow -->
+    <radialGradient id="grad-small-fold" cx="52%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#3E8500" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#4F9900" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#67B000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- LEFT SMALLER LEAF -->
+  <g id="left-leaf">
+    <path d="M 15.73,140.12 C 15.73,140.12 12.73,145.91 12.36,154.24 C 11.99,162.57 12.36,180.67 13.48,190.09 C 14.61,199.50 14.79,201.31 19.10,210.72 C 23.41,220.14 32.40,237.34 39.33,246.57 C 46.25,255.80 52.43,260.15 60.67,266.12 C 68.91,272.09 83.52,278.97 88.76,282.41 C 94.01,285.85 92.13,286.76 92.13,286.76 C 92.13,286.76 93.63,285.13 95.51,285.67 C 97.38,286.22 96.82,288.21 103.37,290.02 C 109.93,291.83 123.03,295.63 134.83,296.53 C 146.63,297.44 174.16,295.45 174.16,295.45 C 174.16,295.45 177.53,287.48 177.53,278.07 C 177.53,268.66 176.03,249.47 174.16,238.97 C 172.28,228.47 170.97,224.12 166.29,215.07 C 161.61,206.02 152.43,192.44 146.07,184.66 C 139.70,176.87 136.89,174.34 128.09,168.36 C 119.29,162.39 105.81,153.70 93.26,148.81 C 80.71,143.92 65.73,140.48 52.81,139.03 C 39.89,137.59 15.73,140.12 15.73,140.12 Z" fill="url(#grad-small-leaf)"/>
+    <g clip-path="url(#clip-small-leaf)">
+      <!-- Subtle curved midrib crease -->
+      <path d="M 16,144 C 68,175 122,225 174,295 C 125,248 65,205 16,144 Z" fill="#3B8200" opacity="0.45" filter="url(#leaf-soften-tight)"/>
+      <ellipse cx="92" cy="216" rx="68" ry="42" transform="rotate(34 92 216)" fill="url(#grad-small-fold)"/>
+      <path d="M 25.0,155.0 Q 55.0,135.0 90.0,120.0" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 42.1,172.9 Q 72.1,152.9 107.1,137.9" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 59.3,190.7 Q 89.3,170.7 124.3,155.7" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 76.4,208.6 Q 106.4,188.6 141.4,173.6" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 93.6,226.4 Q 123.6,206.4 158.6,191.4" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 110.7,244.3 Q 140.7,224.3 175.7,209.3" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 127.9,262.1 Q 157.9,242.1 192.9,227.1" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+      <path d="M 145.0,280.0 Q 175.0,260.0 210.0,245.0" fill="none" stroke="#8AD000" stroke-width="1.5" opacity="0.18"/>
+    </g>
+    <path d="M 15.73,140.12 C 15.73,140.12 12.73,145.91 12.36,154.24 C 11.99,162.57 12.36,180.67 13.48,190.09 C 14.61,199.50 14.79,201.31 19.10,210.72 C 23.41,220.14 32.40,237.34 39.33,246.57 C 46.25,255.80 52.43,260.15 60.67,266.12 C 68.91,272.09 83.52,278.97 88.76,282.41 C 94.01,285.85 92.13,286.76 92.13,286.76 C 92.13,286.76 93.63,285.13 95.51,285.67 C 97.38,286.22 96.82,288.21 103.37,290.02 C 109.93,291.83 123.03,295.63 134.83,296.53 C 146.63,297.44 174.16,295.45 174.16,295.45 C 174.16,295.45 177.53,287.48 177.53,278.07 C 177.53,268.66 176.03,249.47 174.16,238.97 C 172.28,228.47 170.97,224.12 166.29,215.07 C 161.61,206.02 152.43,192.44 146.07,184.66 C 139.70,176.87 136.89,174.34 128.09,168.36 C 119.29,162.39 105.81,153.70 93.26,148.81 C 80.71,143.92 65.73,140.48 52.81,139.03 C 39.89,137.59 15.73,140.12 15.73,140.12 Z" fill="none" stroke="none"/>
+  </g>
+
+  <!-- RIGHT LARGER BANANA LEAF -->
+  <g id="right-leaf">
+    <!-- Base bright chartreuse leaf blade -->
+    <path d="M 488.76,11.95 C 488.76,11.95 479.40,8.51 468.54,7.60 C 457.68,6.70 440.07,5.43 423.60,6.52 C 407.12,7.60 386.33,9.96 369.66,14.12 C 353.00,18.28 336.70,25.16 323.60,31.50 C 310.49,37.84 291.01,52.14 291.01,52.14 C 291.01,52.14 289.89,48.88 289.89,48.88 C 289.89,48.88 295.32,47.61 288.76,53.22 C 282.21,58.84 262.55,70.24 250.56,82.55 C 238.58,94.86 224.91,115.32 216.85,127.09 C 208.80,138.85 206.74,143.20 202.25,153.16 C 197.75,163.11 193.45,173.25 189.89,186.83 C 186.33,200.41 181.84,216.52 180.90,234.62 C 179.96,252.72 184.27,295.45 184.27,295.45 C 184.27,295.45 208.05,301.42 224.72,301.97 C 241.39,302.51 268.35,301.06 284.27,298.71 C 300.19,296.35 308.05,292.37 320.22,287.84 C 332.40,283.32 345.51,277.53 357.30,271.55 C 369.10,265.58 378.28,261.96 391.01,252.00 C 403.75,242.04 422.47,224.12 433.71,211.81 C 444.94,199.50 451.87,188.46 458.43,178.14 C 464.98,167.82 468.35,161.66 473.03,149.90 C 477.72,138.13 483.33,120.93 486.52,107.53 C 489.70,94.14 491.76,85.45 492.13,69.52 C 492.51,53.59 488.76,11.95 488.76,11.95 Z" fill="url(#grad-large-base)"/>
+
+    <g clip-path="url(#clip-large-leaf)">
+      <!-- Parallel banana leaf lateral ribbing across the sunlit blade -->
+      <path d="M 185.0,305.0 Q 220.0,220.0 250.0,125.0" fill="none" stroke="#E8FF45" stroke-width="2.8" opacity="0.22"/>
+      <path d="M 200.3,292.1 Q 236.2,205.6 266.8,109.7" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+      <path d="M 215.6,279.1 Q 252.4,191.2 283.5,94.4" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 230.9,266.2 Q 268.5,176.8 300.3,79.1" fill="none" stroke="#7CB800" stroke-width="2.8" opacity="0.12"/>
+      <path d="M 246.2,253.2 Q 284.7,162.4 317.1,63.8" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 261.5,240.3 Q 300.9,147.9 333.8,48.5" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+      <path d="M 276.8,227.4 Q 317.1,133.5 350.6,33.2" fill="none" stroke="#E8FF45" stroke-width="2.8" opacity="0.22"/>
+      <path d="M 292.1,214.4 Q 333.2,119.1 367.4,17.9" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+      <path d="M 307.4,201.5 Q 349.4,104.7 384.1,2.6" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 322.6,188.5 Q 365.6,90.3 400.9,-12.6" fill="none" stroke="#7CB800" stroke-width="2.8" opacity="0.12"/>
+      <path d="M 337.9,175.6 Q 381.8,75.9 417.6,-27.9" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 353.2,162.6 Q 397.9,61.5 434.4,-43.2" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+      <path d="M 368.5,149.7 Q 414.1,47.1 451.2,-58.5" fill="none" stroke="#E8FF45" stroke-width="2.8" opacity="0.22"/>
+      <path d="M 383.8,136.8 Q 430.3,32.6 467.9,-73.8" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+      <path d="M 399.1,123.8 Q 446.5,18.2 484.7,-89.1" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 414.4,110.9 Q 462.6,3.8 501.5,-104.4" fill="none" stroke="#7CB800" stroke-width="2.8" opacity="0.12"/>
+      <path d="M 429.7,97.9 Q 478.8,-10.6 518.2,-119.7" fill="none" stroke="#E8FF45" stroke-width="1.6" opacity="0.22"/>
+      <path d="M 445.0,85.0 Q 495.0,-25.0 535.0,-135.0" fill="none" stroke="#7CB800" stroke-width="1.6" opacity="0.12"/>
+
+      <!-- Bright sunlit highlight along the central midrib -->
+      <path d="M 225,295 C 275,215 335,140 486,14 C 420,90 365,165 315,255 C 280,280 250,295 225,295 Z"
+            fill="url(#grad-midrib-glow)" filter="url(#leaf-soften)"/>
+
+      <!-- Rolled upper-left leaf blade folding inward -->
+      <path d="M 185,298 C 172,210 215,92 338,28 C 358,78 358,132 332,175 C 302,222 245,278 188,300 Z"
+            fill="url(#grad-inner-roll)"/>
+
+      <!-- Concentric shading ridges inside the rolled curl -->
+      <path d="M 192,282 C 185,205 225,105 325,48" fill="none" stroke="#367E00" stroke-width="5" opacity="0.32" filter="url(#leaf-soften-tight)"/>
+      <path d="M 196,286 C 194,218 232,128 318,74" fill="none" stroke="#75BE00" stroke-width="4" opacity="0.35" filter="url(#leaf-soften-tight)"/>
+      <path d="M 200,290 C 202,232 238,150 310,102" fill="none" stroke="#2D7300" stroke-width="5" opacity="0.35" filter="url(#leaf-soften-tight)"/>
+
+      <!-- Midrib shadow crease separating the rolled lobe from the sunlit right blade -->
+      <path d="M 222,292 C 258,238 298,188 338,145 C 348,132 352,110 346,85 C 358,118 354,152 330,185 C 296,230 258,270 222,292 Z"
+            fill="#2E7400" opacity="0.65" filter="url(#leaf-soften)"/>
+
+      <!-- Deep dark-green tubular pocket at the bottom-left base of the curl -->
+      <path d="M 194,284 C 185,258 205,212 236,192 C 254,180 264,194 256,218 C 245,250 214,288 196,288 Z"
+            fill="url(#grad-curl-pocket)" filter="url(#leaf-soften-tight)"/>
+      
+      <!-- Inner rim highlight of the curled pocket -->
+      <path d="M 193,286 C 184,256 206,208 238,188" fill="none" stroke="#78C200" stroke-width="2.5" opacity="0.55" filter="url(#leaf-soften-tight)"/>
+    </g>
+
+    <!-- Crisp outer leaf silhouette outline -->
+    <path d="M 488.76,11.95 C 488.76,11.95 479.40,8.51 468.54,7.60 C 457.68,6.70 440.07,5.43 423.60,6.52 C 407.12,7.60 386.33,9.96 369.66,14.12 C 353.00,18.28 336.70,25.16 323.60,31.50 C 310.49,37.84 291.01,52.14 291.01,52.14 C 291.01,52.14 289.89,48.88 289.89,48.88 C 289.89,48.88 295.32,47.61 288.76,53.22 C 282.21,58.84 262.55,70.24 250.56,82.55 C 238.58,94.86 224.91,115.32 216.85,127.09 C 208.80,138.85 206.74,143.20 202.25,153.16 C 197.75,163.11 193.45,173.25 189.89,186.83 C 186.33,200.41 181.84,216.52 180.90,234.62 C 179.96,252.72 184.27,295.45 184.27,295.45 C 184.27,295.45 208.05,301.42 224.72,301.97 C 241.39,302.51 268.35,301.06 284.27,298.71 C 300.19,296.35 308.05,292.37 320.22,287.84 C 332.40,283.32 345.51,277.53 357.30,271.55 C 369.10,265.58 378.28,261.96 391.01,252.00 C 403.75,242.04 422.47,224.12 433.71,211.81 C 444.94,199.50 451.87,188.46 458.43,178.14 C 464.98,167.82 468.35,161.66 473.03,149.90 C 477.72,138.13 483.33,120.93 486.52,107.53 C 489.70,94.14 491.76,85.45 492.13,69.52 C 492.51,53.59 488.76,11.95 488.76,11.95 Z" fill="none" stroke="none"/>
+  </g>
+</svg>

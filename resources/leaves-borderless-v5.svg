@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 290" width="460" height="290" fill="none" style="background:none;">
+  <defs>
+    <linearGradient id="leftBase" x1="10%" y1="15%" x2="90%" y2="85%">
+      <stop offset="0%" stop-color="#6CB80C"/>
+      <stop offset="55%" stop-color="#58A006"/>
+      <stop offset="100%" stop-color="#488A03"/>
+    </linearGradient>
+    <linearGradient id="leftShade" x1="75%" y1="80%" x2="20%" y2="20%">
+      <stop offset="0%" stop-color="#356E02" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#4B9204" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#78C610" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightBlade" x1="25%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#87CC0C"/>
+      <stop offset="40%" stop-color="#B8EB12"/>
+      <stop offset="72%" stop-color="#D4FA26"/>
+      <stop offset="100%" stop-color="#A6DF0E"/>
+    </linearGradient>
+    <linearGradient id="midribGlow" x1="35%" y1="90%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#A4E210" stop-opacity="0.4"/>
+      <stop offset="45%" stop-color="#E7FF4A" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#D9FC2E" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B0E612" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="outerCurl" x1="15%" y1="75%" x2="72%" y2="25%">
+      <stop offset="0%" stop-color="#387A04"/>
+      <stop offset="45%" stop-color="#58A608"/>
+      <stop offset="85%" stop-color="#78C610"/>
+      <stop offset="100%" stop-color="#96DA14"/>
+    </linearGradient>
+    <linearGradient id="innerFold" x1="20%" y1="85%" x2="65%" y2="30%">
+      <stop offset="0%" stop-color="#225201"/>
+      <stop offset="50%" stop-color="#3A7C03"/>
+      <stop offset="100%" stop-color="#5CA808"/>
+    </linearGradient>
+    <linearGradient id="deepPocket" x1="25%" y1="88%" x2="55%" y2="45%">
+      <stop offset="0%" stop-color="#194001"/>
+      <stop offset="65%" stop-color="#2B6202"/>
+      <stop offset="100%" stop-color="#458C04"/>
+    </linearGradient>
+  </defs>
+  <g id="left-leaf">
+    <path d="M 18 131 C 92 125, 168 182, 161 271 C 84 278, 8 214, 18 131 Z" fill="url(#leftBase)" stroke="none" style="fill:url(#leftBase);stroke:none;"/>
+    <path d="M 22 135 C 78 164, 126 212, 158 268 C 110 264, 42 216, 22 135 Z" fill="url(#leftShade)" style="fill:url(#leftShade);stroke:none;"/>
+  </g>
+  <g id="right-leaf">
+    <path d="M 173 273 C 154 146, 268 7, 444 13 C 464 138, 354 286, 173 273 Z" fill="url(#rightBlade)" style="fill:url(#rightBlade);stroke:none;"/>
+    <path d="M 192 271 C 248 205, 312 128, 439 18 C 412 68, 344 144, 248 268 C 226 271, 206 272, 192 271 Z" fill="url(#midribGlow)" style="fill:url(#midribGlow);stroke:none;"/>
+    <path d="M 232 269 L 258 225 L 261 226 L 236 269 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 258 265 L 288 198 L 291 199 L 262 264 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 284 257 L 318 168 L 321 169 L 288 256 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 310 245 L 348 135 L 351 136 L 314 244 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 336 228 L 376 102 L 379 103 L 340 226 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 362 206 L 402 72 L 405 73 L 366 204 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 388 178 L 424 46 L 427 47 L 391 175 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 312 32 L 336 88 L 333 89 L 309 33 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 342 23 L 364 74 L 361 75 L 339 24 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 372 17 L 392 58 L 389 59 L 369 18 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 402 14 L 418 42 L 415 43 L 399 15 Z" fill="#6EB50A" fill-opacity="0.22" style="fill:#6EB50A;fill-opacity:0.22;stroke:none;"/>
+    <path d="M 173 273 C 154 146, 240 48, 310 29 C 325 78, 326 125, 304 168 C 272 224, 218 264, 173 273 Z" fill="url(#outerCurl)" style="fill:url(#outerCurl);stroke:none;"/>
+    <path d="M 176 268 C 166 196, 212 128, 268 108 C 288 134, 282 178, 250 218 C 224 248, 194 265, 176 268 Z" fill="url(#innerFold)" style="fill:url(#innerFold);stroke:none;"/>
+    <path d="M 180 263 C 174 222, 202 180, 232 174 C 244 188, 236 220, 212 244 C 198 256, 186 262, 180 263 Z" fill="url(#deepPocket)" style="fill:url(#deepPocket);stroke:none;"/>
+  </g>
+</svg>
